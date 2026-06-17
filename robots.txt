@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kybcrofficial.github.io/sitemap.xml
